@@ -1,0 +1,4 @@
+1- An enemy square shape.
+2- Have a health bar 0% to 100%.
+3- Health degrees with each shot by percentage level depends on bullet damage.
+4- If A bullet hit the target will draw a blow animation.

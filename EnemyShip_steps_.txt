@@ -1,0 +1,4 @@
+1- Make Enemy Ship Small // done
+2- Enemy Ship Move Top to Down // done
+3- Enemy Ship If reach outside bond going to Top
+4- Make Enemy Ship Auto Shot Rockets

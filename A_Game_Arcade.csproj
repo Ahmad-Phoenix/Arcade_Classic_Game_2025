@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4B5F0CBB-EAB7-4F61-9A43-76AF2E228707}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>A_Game_Arcade</RootNamespace>
+    <AssemblyName>A_Game_Arcade</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SharpDX">
+      <HintPath>sharpdx.4.2.0\lib\net45\SharpDX.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpDX.XInput">
+      <HintPath>sharpdx.xinput.4.2.0\lib\net45\SharpDX.XInput.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes Logic\clsGameSettings.cs" />
+    <Compile Include="Classes Logic\clsPlayerCollision.cs" />
+    <Compile Include="Classes Logic\clsGameStatistics.cs" />
+    <Compile Include="classes UI\clsShipsUI.cs" />
+    <Compile Include="Classes Logic\clsWorld.cs" />
+    <Compile Include="Classes Logic\clsShips.cs" />
+    <Compile Include="Classes Logic\clsMissile.cs" />
+    <Compile Include="Classes Logic\clsPlayer.cs" />
+    <Compile Include="Classes Logic\clsSounds.cs" />
+    <Compile Include="classes UI\clsItemUI.cs" />
+    <Compile Include="classes UI\clsMissileUI.cs" />
+    <Compile Include="classes UI\clsPlayerUI.cs" />
+    <Compile Include="classes UI\clsWorldUI.cs" />
+    <Compile Include="Classes Logic\clsGameLevels.cs" />
+    <Compile Include="Classes Logic\clsItem.cs" />
+    <Compile Include="Classes Logic\clsDataGameStatistics.cs" />
+    <Compile Include="frmGameSignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGameSignUp.Designer.cs">
+      <DependentUpon>frmGameSignUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGame_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGame_Menu.Designer.cs">
+      <DependentUpon>FrmGame_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Game.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game.Designer.cs">
+      <DependentUpon>Game.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes Logic\clsShaps.cs" />
+    <Compile Include="FrmGameStats.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGameStats.Designer.cs">
+      <DependentUpon>FrmGameStats.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSignIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSignIn.Designer.cs">
+      <DependentUpon>FrmSignIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmGameSignUp.resx">
+      <DependentUpon>frmGameSignUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGame_Menu.resx">
+      <DependentUpon>FrmGame_Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Game.resx">
+      <DependentUpon>Game.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGameStats.resx">
+      <DependentUpon>FrmGameStats.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSignIn.resx">
+      <DependentUpon>FrmSignIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\FA25_Jet_Shape.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\Jet_fighters_Game_Bullet_Shape.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\Health_Kit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\Ammo_Kit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\Ammo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\Main_Game_BackImg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game_Fighters_Imgs\pngwing.com.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
